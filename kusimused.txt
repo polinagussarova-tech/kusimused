@@ -1,6 +1,6 @@
 1. Kuidas nimetatakse ühte tabeli lahtrit? (Excel) cell
 
-2. Kuidas nimetatakse punktidega loendit? (Word)
+2. Kuidas nimetatakse punktidega loendit? (Word)bulleted list
 
 3. Milleks kasutatakse PowerPointi? 
 
