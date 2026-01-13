@@ -1,7 +1,7 @@
 1. Kuidas nimetatakse ühte tabeli lahtrit? (Excel) cel l
 2. Kuidas nimetatakse punktidega loendit? (Word)bulleted lis t
 
-3. Milleks kasutatakse PowerPointi? Presentatioo n
+3. Milleks kasutatakse PowerPointi? Presentatioon
 
 4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)animatio ns
 
