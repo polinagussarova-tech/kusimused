@@ -3,6 +3,6 @@
 
 3. Milleks kasutatakse PowerPointi? Presentatioon
 
-4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)animatio ns
+4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)animatioon
 
 5. Millise funktsiooniga Excelis saab leida suurima arvu lahtrite vahemikus? (Excel)LARG E
