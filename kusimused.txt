@@ -1,7 +1,7 @@
 1. Kuidas nimetatakse ühte tabeli lahtrit? (Excel)
 Lahter
 2. Kuidas nimetatakse punktidega loendit? (Word)
-
+Täpploend
 3. Milleks kasutatakse PowerPointi? 
 
 4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)
