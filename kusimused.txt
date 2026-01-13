@@ -6,4 +6,4 @@
 
 4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)animatio ns
 
-5. Millise funktsiooniga Excelis saab leida suurima arvu lahtrite vahemikus? (Excel)LARGE
+5. Millise funktsiooniga Excelis saab leida suurima arvu lahtrite vahemikus? (Excel)LARG E
