@@ -3,7 +3,7 @@ Lahter
 2. Kuidas nimetatakse punktidega loendit? (Word)
 Täpploend
 3. Milleks kasutatakse PowerPointi? 
-
+Esitluste tegemiseks
 4. Kuidas nimetatakse objektide liikumist slaidil? (PowerPoint)
 
 5. Millise funktsiooniga Excelis saab leida suurima arvu lahtrite vahemikus? (Excel)
